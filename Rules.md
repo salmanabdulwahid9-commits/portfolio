@@ -15,3 +15,4 @@ Zero horizontal scrolling on any screen size.
 Multi-column grids must stack cleanly into 1 column on mobile.
 Navigation links must collapse into a clean mobile menu on small screens.
 All buttons and links must be easy to tap on mobile (at least `44px` height).
+//Deploy using the github deploy.md insutrutions secure the deployed token block unauhtorized access.
