@@ -1,0 +1,19 @@
+# Security: Exclude sensitive credentials and personal access tokens
+deploy.md
+*.token
+*.key
+*.pem
+*.secret
+.env*
+credentials.json
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & Workspace configs
+.vscode/
+.idea/
+*.swp
+*.bak

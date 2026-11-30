@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Salman — Staff Software Engineer specializing in Distributed Systems, High-Throughput Infrastructure, and Cloud Architecture.">
+  <title>Salman // Staff Software Engineer — Engineered Precision</title>
+  
+  <!-- Typography Fonts (Geist & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Pure CSS3 Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="blueprint-grid">
+
+  <!-- ========================================================================
+       SITE HEADER & NAVIGATION
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-link" aria-label="Salman Home">
+        <span class="brand-icon">S</span>
+        <span class="brand-title">SALMAN <span class="brand-role">// STAFF ENG</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#systems" class="nav-link">ARCH // CORE</a>
+        <a href="#projects" class="nav-link">PROJECTS</a>
+        <a href="#adr" class="nav-link">ADR RECORDS</a>
+        <a href="#track-record" class="nav-link">EXPERIENCE</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+
+      <!-- Operational Status Pill -->
+      <div class="header-status-badge" title="Systems availability and advisory state">
+        <span class="status-dot"></span>
+        <span>STATUS: 99.999% OPERATIONAL</span>
+      </div>
+
+      <!-- Mobile Hamburger Button (min 44px tap target) -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#systems" class="nav-link mobile-link">ARCH // CORE</a>
+        <a href="#projects" class="nav-link mobile-link">PROJECTS</a>
+        <a href="#adr" class="nav-link mobile-link">ADR RECORDS</a>
+        <a href="#track-record" class="nav-link mobile-link">EXPERIENCE</a>
+        <a href="#faq" class="nav-link mobile-link">FAQ</a>
+        <a href="#contact" class="nav-link mobile-link">CONTACT & ADVISORY</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         HERO SECTION: High-Impact Staff Engineer Thesis
+         ====================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="hero-meta">
+              <span class="hero-meta-label">DISCIPLINE: SYSTEMS &amp; INFRASTRUCTURE</span>
+              <span class="chip chip-metric">L7 STAFF CALIBER</span>
+            </div>
+            
+            <h1 class="hero-title">
+              Architecting <span class="accent-cyan">distributed systems</span> with zero-compromise precision.
+            </h1>
+            
+            <p class="hero-description">
+              Staff Software Engineer leading high-scale distributed data platforms, consensus protocols, and low-latency cloud infrastructure. Turning architectural complexity into predictable, fault-tolerant execution.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore Systems Portfolio</a>
+              <a href="#contact" class="btn btn-secondary">Request Architecture Advisory</a>
+              <a href="#adr" class="btn btn-mono">git log --stat</a>
+            </div>
+          </div>
+
+          <!-- Hero Terminal / Engineering Rigor Well -->
+          <div class="hero-terminal" aria-label="System diagnostic terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+              </div>
+              <span class="terminal-title">telemetry-probe.log</span>
+              <span class="terminal-status-tag">LIVE DAEMON</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">sysctl --cluster-mesh --audit</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-comment"># Validating consensus quorum and partition tolerance</span>
+              </div>
+              <div class="terminal-line">
+                <span>[NODE 01..128]</span>
+                <span class="terminal-highlight">RAFT_QUORUM: SYNCHRONIZED</span>
+              </div>
+              <div class="terminal-line">
+                <span>[THROUGHPUT]</span>
+                <span class="terminal-val">142,500,000 QPS</span>
+                <span>(Peak 99.999% SLA)</span>
+              </div>
+              <div class="terminal-line">
+                <span>[TAIL_P999]</span>
+                <span class="terminal-val">4.2ms</span>
+                <span>(Jitter: ±0.18ms)</span>
+              </div>
+              <div class="terminal-line">
+                <span>[REPLICATION]</span>
+                <span class="terminal-highlight">MULTI-REGION ACTIVE-ACTIVE</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt;</span>
+                <span class="terminal-cmd">Ready for production ingestion.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- System Telemetry & Quantitative Metrics Bar -->
+        <div class="metrics-strip">
+          <div class="metric-cell">
+            <span class="metric-key">PEAK INGESTION SCALE</span>
+            <div class="metric-value-wrap">
+              <span class="metric-value">120M+</span>
+              <span class="metric-trend">▲ QPS</span>
+            </div>
+            <span class="metric-sub">Distributed message bus throughput</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-key">GLOBAL P99 TAIL LATENCY</span>
+            <div class="metric-value-wrap">
+              <span class="metric-value">&lt; 8.4ms</span>
+              <span class="metric-trend">▼ -42%</span>
+            </div>
+            <span class="metric-sub">Across 5 geo-distributed edge regions</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-key">ANNUAL INFRA SAVINGS</span>
+            <div class="metric-value-wrap">
+              <span class="metric-value">$6.2M</span>
+              <span class="metric-trend">▼ OPEX</span>
+            </div>
+            <span class="metric-sub">Storage tiering &amp; memory packing</span>
+          </div>
+
+          <div class="metric-cell">
+            <span class="metric-key">SYSTEM AVAILABILITY</span>
+            <div class="metric-value-wrap">
+              <span class="metric-value">99.999%</span>
+              <span class="metric-trend">5 NINES</span>
+            </div>
+            <span class="metric-sub">Zero unplanned tier-1 outages (3 yrs)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CORE ARCHITECTURAL PRINCIPLES & SYSTEMS
+         ====================================================================== -->
+    <section id="systems" class="section-wrapper">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">ENGINEERING PILLARS</span>
+          <h2 class="section-title">Architectural Disciplines &amp; Principles</h2>
+          <p class="section-subtitle">
+            Rigorous engineering standards distilled from leading planetary-scale cloud and distributed data platforms.
+          </p>
+        </header>
+
+        <div class="principles-grid">
+          <!-- Principle 1 -->
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-num">[ARCH-01]</span>
+              <span class="chip chip-tech">DISTRIBUTED</span>
+            </div>
+            <h3 class="principle-title">Consensus, State &amp; Partition Tolerance</h3>
+            <p class="principle-desc">
+              Designing battle-tested coordination engines utilizing Raft and Paxos variants. Mitigating split-brain hazards, ensuring linearizable reads without stalling global writes under WAN degradation.
+            </p>
+            <div class="principle-specs">
+              <span class="chip chip-tech">RAFT PROTOCOL</span>
+              <span class="chip chip-tech">ETCD / CONSUL</span>
+              <span class="chip chip-tech">JAPSEP VERIFIED</span>
+            </div>
+          </article>
+
+          <!-- Principle 2 -->
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-num">[ARCH-02]</span>
+              <span class="chip chip-tech">PERFORMANCE</span>
+            </div>
+            <h3 class="principle-title">Sub-Millisecond Tail Latency Pruning</h3>
+            <p class="principle-desc">
+              Eradicating tail latency bloat via zero-allocation memory pools, cache-conscious data topologies, kernel bypass (eBPF/DPDK), and asynchronous batching pipelines.
+            </p>
+            <div class="principle-specs">
+              <span class="chip chip-tech">eBPF</span>
+              <span class="chip chip-tech">ZERO-COPY I/O</span>
+              <span class="chip chip-tech">SIMD VECTORIZATION</span>
+            </div>
+          </article>
+
+          <!-- Principle 3 -->
+          <article class="principle-card">
+            <div class="principle-header">
+              <span class="principle-num">[ARCH-03]</span>
+              <span class="chip chip-tech">GOVERNANCE</span>
+            </div>
+            <h3 class="principle-title">Institutional Systems Governance</h3>
+            <p class="principle-desc">
+              Elevating engineering organizations through disciplined Architectural Decision Records (ADRs), chaos engineering game days, threat-modeling reviews, and automated contract testing.
+            </p>
+            <div class="principle-specs">
+              <span class="chip chip-tech">RFC GOVERNANCE</span>
+              <span class="chip chip-tech">CHAOS EXPERIMENTS</span>
+              <span class="chip chip-tech">SLO / ERROR BUDGETS</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FEATURED PROJECTS & ARTIFACTS
+         ====================================================================== -->
+    <section id="projects" class="section-wrapper">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">PRODUCTION ARTIFACTS</span>
+          <h2 class="section-title">High-Scale Systems &amp; Technical Projects</h2>
+          <p class="section-subtitle">
+            End-to-end production architectures delivering high throughput, resilience, and measurable business impact.
+          </p>
+        </header>
+
+        <!-- Project Category Filter -->
+        <div class="project-filters" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">ALL SYSTEMS</button>
+          <button class="filter-btn" data-filter="distributed">DISTRIBUTED ENGINES</button>
+          <button class="filter-btn" data-filter="storage">STORAGE &amp; LOGS</button>
+          <button class="filter-btn" data-filter="infra">CLOUD INFRASTRUCTURE</button>
+        </div>
+
+        <div class="projects-grid" id="projectsContainer">
+          
+          <!-- Project 1 -->
+          <article class="project-card" data-category="distributed">
+            <div class="project-card-header">
+              <span class="project-meta-id">SYSTEM-ID: AURA-STREAM-01</span>
+              <span class="project-meta-highlight">THROUGHPUT: 120M QPS // -38% P99</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AetherMesh: Global Stream Routing Engine</h3>
+              <p class="project-summary">
+                A distributed real-time event streaming plane connecting 45 datacenter zones. Built with lockless ring buffers, custom gossip protocol topology, and automatic hotspot backpressure shedding.
+              </p>
+              <div class="project-well">
+                <span class="project-well-title">Architectural Impact</span>
+                Eliminated cross-regional message starvation during optical fiber cuts. Maintained strict ordering guarantees with under 4.8ms transit time.
+              </div>
+              <div class="project-tags">
+                <span class="chip chip-tech">RUST</span>
+                <span class="chip chip-tech">KAFKA ARCHITECTURE</span>
+                <span class="chip chip-tech">GRPC / PROTOBUF</span>
+                <span class="chip chip-metric">ZERO-ALLOC</span>
+              </div>
+              <div class="project-actions">
+                <a href="#adr" class="btn btn-secondary">Review ADR-104</a>
+                <a href="#contact" class="btn btn-mono">sys.inspect()</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="storage">
+            <div class="project-card-header">
+              <span class="project-meta-id">SYSTEM-ID: VORTEX-KV-02</span>
+              <span class="project-meta-highlight">SCALE: 18 PETABYTES // $3.8M SAVED</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">VortexDB: Tiered Hybrid-LSM Key-Value Store</h3>
+              <p class="project-summary">
+                A disaggregated persistent storage engine combining NVMe SSD fast-cache tiers with cold object storage (S3/GCS) compaction policies for massive time-series ingestion.
+              </p>
+              <div class="project-well">
+                <span class="project-well-title">Architectural Impact</span>
+                Slashed infrastructure footprint by 62% through fractional block indexing and Zstandard dictionary compression on cold compaction passes.
+              </div>
+              <div class="project-tags">
+                <span class="chip chip-tech">C++20</span>
+                <span class="chip chip-tech">LSM TREE</span>
+                <span class="chip chip-tech">NVME IO_URING</span>
+                <span class="chip chip-metric">18PB PRODUCTION</span>
+              </div>
+              <div class="project-actions">
+                <a href="#adr" class="btn btn-secondary">Review ADR-089</a>
+                <a href="#contact" class="btn btn-mono">bench.run()</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="infra">
+            <div class="project-card-header">
+              <span class="project-meta-id">SYSTEM-ID: HYPERPLANE-03</span>
+              <span class="project-meta-highlight">LATENCY: &lt;1.8MS // ZERO OUTAGE</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">HyperPlane: eBPF Multi-Tenant Service Mesh</h3>
+              <p class="project-summary">
+                Kernel-level traffic controller bypassing user-space proxy overhead for 14,000 Kubernetes microservices. Features dynamic mTLS session resumption and packet-level rate limiting.
+              </p>
+              <div class="project-well">
+                <span class="project-well-title">Architectural Impact</span>
+                Replaced traditional sidecar proxies, recapturing 18,000 CPU cores and shaving 9ms off internal RPC request cascades.
+              </div>
+              <div class="project-tags">
+                <span class="chip chip-tech">GO</span>
+                <span class="chip chip-tech">EBPF (CILIUM)</span>
+                <span class="chip chip-tech">KUBERNETES OPERATORS</span>
+                <span class="chip chip-metric">14K PODS</span>
+              </div>
+              <div class="project-actions">
+                <a href="#adr" class="btn btn-secondary">Review ADR-112</a>
+                <a href="#contact" class="btn btn-mono">mesh.status()</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="distributed">
+            <div class="project-card-header">
+              <span class="project-meta-id">SYSTEM-ID: QUORUM-GATE-04</span>
+              <span class="project-meta-highlight">RECOVERY: 220MS // 0 DATA LOSS</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">ChronosConsensus: Fast-Path Byzantine Fault Engine</h3>
+              <p class="project-summary">
+                Optimistic consensus protocol executing single-round-trip commits during synchronous steady state while safely stepping back to Raft leader failovers under adversarial network splits.
+              </p>
+              <div class="project-well">
+                <span class="project-well-title">Architectural Impact</span>
+                Formal verification in TLA+ proved safety and liveness invariants across 1,000,000 simulated network perturbation states.
+              </div>
+              <div class="project-tags">
+                <span class="chip chip-tech">RUST</span>
+                <span class="chip chip-tech">TLA+ MODELING</span>
+                <span class="chip chip-tech">CONSENSUS</span>
+                <span class="chip chip-metric">FORMALLY VERIFIED</span>
+              </div>
+              <div class="project-actions">
+                <a href="#adr" class="btn btn-secondary">Review ADR-078</a>
+                <a href="#contact" class="btn btn-mono">verify.tla()</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ARCHITECTURAL DECISION RECORDS (ADR HIGHLIGHTS)
+         ====================================================================== -->
+    <section id="adr" class="section-wrapper">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">DESIGN DECISION ARCHIVES</span>
+          <h2 class="section-title">Architectural Decision Records (ADRs)</h2>
+          <p class="section-subtitle">
+            Transparent analysis of engineering trade-offs, rationale, and quantifiable production results.
+          </p>
+        </header>
+
+        <div class="adr-container">
+          <!-- ADR 1 -->
+          <article class="adr-card">
+            <div class="adr-meta">
+              <span class="adr-badge">ADR-112: ACCEPTED</span>
+              <span class="chip chip-tech">NETWORKING</span>
+            </div>
+            <h3 class="adr-title">Bypassing User-Space Envoy Sidecars via eBPF Socket Splicing</h3>
+            <p class="adr-details">
+              <strong>Context:</strong> As microservice density crossed 10k pods, sidecar context-switching and TCP buffer copies consumed 28% of overall cluster CPU.
+              <br><br>
+              <strong>Decision:</strong> Route pod-to-pod RPCs directly via Linux sockops and BPF maps in kernel space, preserving mTLS authentication tokens while eliminating socket overhead.
+            </p>
+            <div class="adr-metrics-list">
+              <div class="adr-metric-item">
+                <span class="adr-metric-lbl">CPU RECAPTURED</span>
+                <span class="adr-metric-num">18,400 Cores</span>
+              </div>
+              <div class="adr-metric-item">
+                <span class="adr-metric-lbl">P99 LATENCY DELTA</span>
+                <span class="adr-metric-num">-9.2ms (-68%)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ADR 2 -->
+          <article class="adr-card">
+            <div class="adr-meta">
+              <span class="adr-badge">ADR-089: ACCEPTED</span>
+              <span class="chip chip-tech">DATA STORAGE</span>
+            </div>
+            <h3 class="adr-title">Disaggregating LSM Storage from Compute with Tiered S3 Compaction</h3>
+            <p class="adr-details">
+              <strong>Context:</strong> State-heavy databases were constrained by local NVMe drive capacities, causing costly node overprovisioning solely for disk space.
+              <br><br>
+              <strong>Decision:</strong> Introduce asynchronous cloud-object streaming compaction for SSTables older than 48 hours with bloom filter indexes retained in memory.
+            </p>
+            <div class="adr-metrics-list">
+              <div class="adr-metric-item">
+                <span class="adr-metric-lbl">STORAGE OPEX</span>
+                <span class="adr-metric-num">-$3.8M / Year</span>
+              </div>
+              <div class="adr-metric-item">
+                <span class="adr-metric-lbl">RECOVERY TIME (MTTR)</span>
+                <span class="adr-metric-num">4.5 min (was 3 hrs)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         EXPERIENCE & TRACK RECORD
+         ====================================================================== -->
+    <section id="track-record" class="section-wrapper">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">CAREER TIMELINE</span>
+          <h2 class="section-title">Leadership &amp; Engineering Track Record</h2>
+          <p class="section-subtitle">
+            A decade of organizational and architectural leadership across hyper-growth and enterprise scale.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-time">2022 — PRESENT</div>
+            <div class="timeline-card">
+              <div class="timeline-role-header">
+                <h3 class="timeline-role">Staff Software Engineer — Distributed Infrastructure</h3>
+                <span class="timeline-company">Global Cloud Platform</span>
+              </div>
+              <p class="timeline-desc">
+                Technical lead for the Core Data Ingestion &amp; Storage Group (42 engineers across 5 squads). Accountable for planet-scale streaming and multi-region consensus infrastructure.
+              </p>
+              <ul class="timeline-highlights">
+                <li>Spearheaded multi-region active-active cluster deployment, achieving 99.999% SLA across 3 consecutive years.</li>
+                <li>Redesigned partition balancer algorithm, mitigating cluster cascading degradation during fiber cuts.</li>
+                <li>Authored 14 core RFCs and instituted organizational architecture review boards.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-time">2019 — 2022</div>
+            <div class="timeline-card">
+              <div class="timeline-role-header">
+                <h3 class="timeline-role">Principal Systems Engineer — Storage &amp; Mesh</h3>
+                <span class="timeline-company">Fintech High-Throughput Engine</span>
+              </div>
+              <p class="timeline-desc">
+                Directed platform modernization from monolithic clusters to microservices and eBPF-powered service mesh handling financial transaction settlements.
+              </p>
+              <ul class="timeline-highlights">
+                <li>Delivered sub-millisecond settlement logging system processing $14B daily transaction volume.</li>
+                <li>Decreased cloud expenditure by $4.2M annually via automated bin-packing and cold storage migration.</li>
+                <li>Mentored 8 senior engineers to Staff and Principal promotions.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-time">2016 — 2019</div>
+            <div class="timeline-card">
+              <div class="timeline-role-header">
+                <h3 class="timeline-role">Senior Distributed Systems Engineer</h3>
+                <span class="timeline-company">Cloud Scale Networks</span>
+              </div>
+              <p class="timeline-desc">
+                Engineered edge reverse proxies, distributed caching layers, and load balancing algorithms.
+              </p>
+              <ul class="timeline-highlights">
+                <li>Implemented zero-copy TCP socket proxying using Linux epoll and modern C++.</li>
+                <li>Formulated automated canary deployment validation using statistical divergence analysis.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FREQUENTLY ASKED QUESTIONS (ACCORDION / DETAILS)
+         ====================================================================== -->
+    <section id="faq" class="section-wrapper">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-badge">FREQUENT INQUIRIES</span>
+          <h2 class="section-title">Architectural &amp; Advisory FAQ</h2>
+          <p class="section-subtitle">
+            Common questions regarding advisory engagements, systems philosophy, and technical evaluations.
+          </p>
+        </header>
+
+        <div class="faq-list" id="faqList">
+          <!-- FAQ Item 1 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>What types of architectural consulting or advisory engagements do you accept?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                I partner with executive engineering leadership, founders, and principal architects on: (1) Architecture Reviews &amp; Failure Mode Analyses prior to high-volume scale-up; (2) Tail-latency profiling and system bottlenecks remediation; (3) Multi-region disaster recovery and consensus validation; and (4) Establishing high-performing RFC and technical decision governance frameworks.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Why choose pure semantic HTML5 &amp; CSS3 over heavy JavaScript frameworks?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                As outlined in <em>Rules.md</em>, minimalism is an engineering discipline. Pure HTML5/CSS3 delivers instant first-contentful paint (< 50ms), zero dependency vulnerabilities, perfect accessibility, and longevity. Heavy frameworks introduce bundle bloat and runtime overhead that are unjustifiable for high-clarity technical communication.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>How do you approach cloud cost optimization without degrading reliability?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                Cost optimization begins at the data model and allocation boundary, not merely by purchasing reserved instances. By analyzing cache hit-ratios, implementing tiered compaction (hot NVMe to cold object storage), and eliminating redundant inter-zone egress traffic, high systems efficiency is achieved organically.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>What is your methodology for validating distributed system safety?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                Formal specifications using TLA+ for core consensus logic, followed by rigorous Jepsen partition injection in staging environments. We test network partitions, clock drift, process kill signals, and corrupted packet states before any code reaches production.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CONTACT & ADVISORY REQUEST FORM
+         ====================================================================== -->
+    <section id="contact" class="section-wrapper">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <header class="section-header">
+              <span class="section-badge">GET IN TOUCH</span>
+              <h2 class="section-title">Initiate Architecture Dialogue</h2>
+              <p class="section-subtitle">
+                Available for select Staff+ advisory, technical board roles, and critical systems audits.
+              </p>
+            </header>
+
+            <div class="contact-card">
+              <div class="contact-channel">
+                <span class="channel-label">Direct Communication Channel</span>
+                <span class="channel-value"><a href="mailto:salman@systems-arch.io">salman@systems-arch.io</a></span>
+              </div>
+              <div class="contact-channel">
+                <span class="channel-label">Encrypted Key Fingerprint</span>
+                <span class="channel-value" style="font-family: var(--font-mono); font-size: 0.8125rem; color: var(--text-tertiary);">
+                  4F92 B71C 83E0 2A9D 5C14
+                </span>
+              </div>
+              <div class="contact-channel">
+                <span class="channel-label">Location / Base of Operations</span>
+                <span class="channel-value">San Francisco, CA // Global Remote</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form with Validation (Rules.md & DESIGN.md) -->
+          <div class="form-container">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="fullName" class="form-label">FULL NAME *</label>
+                <input type="text" id="fullName" name="fullName" class="form-input" placeholder="e.g. Elena Rostova" required>
+                <span class="form-error-msg" id="nameError">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="workEmail" class="form-label">WORK EMAIL *</label>
+                <input type="email" id="workEmail" name="workEmail" class="form-input" placeholder="e.g. elena@company.com" required>
+                <span class="form-error-msg" id="emailError">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="engagementType" class="form-label">ENGAGEMENT SCOPE</label>
+                <select id="engagementType" name="engagementType" class="form-select">
+                  <option value="architecture-audit">Architecture Audit &amp; Bottleneck Review</option>
+                  <option value="staff-advisory">Staff+ Engineering Advisory / Advisory Board</option>
+                  <option value="scale-consulting">High-Throughput Systems Scaling (100M+ QPS)</option>
+                  <option value="general-inquiry">General Technical Dialogue</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projectScope" class="form-label">TECHNICAL CONTEXT / SCOPE *</label>
+                <textarea id="projectScope" name="projectScope" class="form-textarea" placeholder="Detail your system workload, current bottlenecks, SLA expectations, and timeframe..." required></textarea>
+                <span class="form-error-msg" id="scopeError">Please provide a brief technical context (min 15 characters).</span>
+              </div>
+
+              <!-- Checkbox (DESIGN.md: 16px square, 1px solid #cbd5e1, cyan check) -->
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="ndaCheck" name="ndaCheck" class="form-checkbox">
+                <span>Mutual Non-Disclosure Agreement (NDA) required before deep inspection</span>
+              </label>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Transmit Advisory Request
+              </button>
+
+              <div id="formStatus" class="form-status-alert is-success" role="alert" style="display: none;">
+                [STATUS: 200 OK] Inquiry received. An architectural response will follow within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-icon">S</span>
+          <span>SALMAN // STAFF SOFTWARE ENGINEER</span>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Overview</a>
+          <a href="#systems">Architecture</a>
+          <a href="#projects">Systems</a>
+          <a href="#adr">ADRs</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>SPEC: ENGINEERED PRECISION // ZERO FRAMEWORKS // PURE HTML5+CSS3</span>
+        <span>SHA-256: 7f8a3c9... // &copy; 2026 SALMAN. ALL RIGHTS RESERVED.</span>
+        <button class="btn-back-to-top" id="backToTopBtn" aria-label="Return to top of page">
+          <span>▲ TOP</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Pure Vanilla JavaScript (Rules.md: js/main.js) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
