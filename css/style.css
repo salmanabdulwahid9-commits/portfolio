@@ -884,6 +884,17 @@ ul, ol {
   color: var(--text-secondary);
   margin-bottom: 1.25rem;
   line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.project-well a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.project-well a:hover {
+  color: var(--accent-primary-hover);
 }
 
 .project-well-title {
@@ -905,10 +916,81 @@ ul, ol {
 
 .project-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
   border-top: 1px solid var(--border-default);
   padding-top: 1.25rem;
+}
+
+/* GitHub Repository Index Strip */
+.github-directory {
+  margin-top: 2rem;
+  background-color: var(--surface-1);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-card);
+  padding: 1.25rem 1.5rem;
+}
+
+.github-directory-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 0.875rem;
+  margin-bottom: 0.875rem;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.github-directory-title {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.github-directory-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1.5rem;
+}
+
+.github-directory-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.github-directory-name {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.github-directory-link {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+  overflow-wrap: anywhere;
+  min-height: var(--min-tap-target);
+  display: inline-flex;
+  align-items: center;
+}
+
+.github-directory-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .github-directory-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Hidden state for filter */
