@@ -1,5 +1,6 @@
 # Security: Exclude sensitive credentials and personal access tokens
 deploy.md
+salmanabdulwahid.md
 *.token
 *.key
 *.pem
